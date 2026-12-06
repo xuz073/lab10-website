@@ -1,35 +1,29 @@
-Welcome to My Website!
+# Welcome to My Website!
 
 Hi! Welcome to my personal website for CSE 29 Lab 10.
 
-About Me
-
+## About Me
 I am a UC San Diego student interested in technology, programming, and computer science.
 
-My Interests
+## My Interests
+- Programming
+- Technology
+- Music
+- Traveling
 
-Programming
+## My Favorite Quote
+**Never stop learning!**
 
-Technology
+I believe that *practice makes perfect*.
 
-Music
+## Useful Link
+Visit [UC San Diego](https://ucsd.edu/)!
 
-Traveling
+## My Favorite Animal
 
-My Favorite Quote
+![Cute Cat](https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600)
 
-Never stop learning!
-
-I believe that practice makes perfect.
-
-Useful Link
-
-Visit UC San Diego!
-
-My Favorite Animal
-
-
-
-Fun Fact
-
+## Fun Fact
 I am learning how to build my own website using GitHub Pages!
+
+[Visit My Second Page](./about.md)
